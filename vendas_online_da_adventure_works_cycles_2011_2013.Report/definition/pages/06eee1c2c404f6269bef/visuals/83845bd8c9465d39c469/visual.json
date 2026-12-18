@@ -119,21 +119,21 @@
             "zoom": {
               "expr": {
                 "Literal": {
-                  "Value": "1.1D"
+                  "Value": "0.64D"
                 }
               }
             },
             "centerLatitude": {
               "expr": {
                 "Literal": {
-                  "Value": "26.132927572169265D"
+                  "Value": "31.13090693858628D"
                 }
               }
             },
             "centerLongitude": {
               "expr": {
                 "Literal": {
-                  "Value": "-107.56450891494751D"
+                  "Value": "3.9022815123325927D"
                 }
               }
             }
